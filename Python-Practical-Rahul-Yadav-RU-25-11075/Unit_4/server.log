@@ -1,0 +1,22 @@
+2026-12-01 08:00:01 INFO Server started on port 8080
+2026-12-01 08:01:15 INFO User login successful for user admin
+2026-12-01 08:03:42 WARNING Disk usage at 85 percent
+2026-12-01 08:05:10 INFO Request processed in 120 ms
+2026-12-01 08:07:55 ERROR Database connection failed
+2026-12-01 08:08:30 INFO Retrying database connection
+2026-12-01 08:08:35 INFO Database connection restored
+2026-12-01 08:12:00 WARNING Memory usage high at 78 percent
+2026-12-01 08:15:21 INFO User logout successful for user admin
+2026-12-01 08:20:44 ERROR Timeout while calling payment service
+2026-12-01 08:21:00 INFO Retrying payment service call
+2026-12-01 08:21:05 INFO Payment service call successful
+2026-12-01 08:30:10 WARNING Slow response detected in request handler
+2026-12-01 08:35:50 INFO Cache cleared successfully
+2026-12-01 08:40:12 INFO User login successful for user guest
+2026-12-01 08:45:33 ERROR File not found uploads report pdf
+2026-12-01 08:50:01 INFO Request processed in 95 ms
+2026-12-01 08:55:19 WARNING Disk usage at 90 percent
+2026-12-01 09:00:00 INFO Scheduled backup started
+2026-12-01 09:10:27 INFO Scheduled backup completed successfully
+2026-12-01 09:15:42 ERROR Unauthorized access attempt blocked
+2026-12-01 09:20:00 INFO Server heartbeat OK
